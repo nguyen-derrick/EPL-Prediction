@@ -2,13 +2,15 @@
 
 Predicts the final Premier League table by playing the rest of the season 20,000 times.
 
+**[Open the demo](https://derricknguyen.vercel.app/demos/premier-league)** | [See the notebook](premier-league-forecast.ipynb) | [Run it in Colab](https://colab.research.google.com/github/nguyen-derrick/EPL-Prediction/blob/main/premier-league-forecast.ipynb)
+
 By [Derrick Nguyen](https://derricknguyen.vercel.app/). Forecast made on December 25, 2026, using all 160 matches played up to December 21.
 
 ![Predicted final 2026-27 table with a likely points range for each team](docs/images/forecast-2026-27.png)
 
 ## 2026-27: who finishes where
 
-Arsenal are clear favorites. They lead by 6 points and win the title in 76% of the simulated seasons.
+Arsenal are clear favourites. They lead by 6 points and win the title in 76% of the simulated seasons.
 
 | Team | Points now | Expected points | Likely range | Title | Top 4 | Go down |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -118,6 +120,10 @@ The lesson: the notebook gave one number per team and no chances. Arsenal's fast
 - Promoted teams have no Premier League matches in the last season, so their ratings start from what past promoted teams did.
 - Home edge is the same for every team.
 - "Top 4" means league places 1 to 4, not who qualifies for Europe.
+
+## The notebook
+
+[premier-league-forecast.ipynb](premier-league-forecast.ipynb) walks through both seasons and the original 2022-23 analysis, with every table and graph and what I take from each one. It is saved with its results, so there is nothing to run.
 
 ## Run it
 
