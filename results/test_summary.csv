@@ -1,0 +1,9 @@
+forecast,method,seasons,average_miss,title_right,top4_right,relegated_right,in_range
+same season,Model,7,5.6242,7.0,3.2857,2.1429,0.75
+same season,Model without shots on target,7,5.7235,7.0,3.1429,2.2857,0.7714
+same season,Points per game carried on,7,6.9538,4.0,3.4286,2.2857,
+same season,Last season's points repeated,7,11.0639,3.0,2.5714,1.2857,
+next season,Model,6,9.886,4.0,2.6667,1.5,0.7917
+next season,Points per game carried on,6,13.2837,2.0,2.0556,1.1667,
+next season,Last season's points repeated,6,11.3055,3.0,2.5,1.0611,
+next season,Every team gets the same,6,14.1983,0.3,0.8,0.45,

@@ -1,0 +1,53 @@
+forecast,season,method,average_miss,title_right,top4_right,relegated_right,in_range
+same season,2019-20,Model,5.4796,1.0,3.0,2.0,0.8
+same season,2019-20,Model without shots on target,5.5068,1.0,3.0,2.0,0.85
+same season,2019-20,Points per game carried on,7.425,1.0,3.0,2.0,
+same season,2019-20,Last season's points repeated,9.1729,0.0,3.0,0.6667,
+same season,2020-21,Model,4.5668,1.0,3.0,3.0,0.9
+same season,2020-21,Model without shots on target,4.6087,1.0,3.0,3.0,0.85
+same season,2020-21,Points per game carried on,8.0515,0.0,3.0,3.0,
+same season,2020-21,Last season's points repeated,11.313,0.0,4.0,1.3333,
+same season,2021-22,Model,5.8259,1.0,3.0,2.0,0.75
+same season,2021-22,Model without shots on target,5.5283,1.0,3.0,2.0,0.9
+same season,2021-22,Points per game carried on,5.1426,1.0,4.0,2.0,
+same season,2021-22,Last season's points repeated,10.71,1.0,3.0,2.0,
+same season,2022-23,Model,6.8692,1.0,3.0,0.0,0.65
+same season,2022-23,Model without shots on target,6.9797,1.0,2.0,1.0,0.7
+same season,2022-23,Points per game carried on,6.8694,0.0,4.0,1.0,
+same season,2022-23,Last season's points repeated,12.6273,1.0,1.0,0.0,
+same season,2023-24,Model,4.8007,1.0,4.0,3.0,0.75
+same season,2023-24,Model without shots on target,5.0135,1.0,4.0,3.0,0.75
+same season,2023-24,Points per game carried on,6.5312,0.0,4.0,3.0,
+same season,2023-24,Last season's points repeated,10.5417,1.0,2.0,2.0,
+same season,2024-25,Model,6.7052,1.0,4.0,2.0,0.6
+same season,2024-25,Model without shots on target,6.9653,1.0,4.0,2.0,0.6
+same season,2024-25,Points per game carried on,7.4942,1.0,3.0,2.0,
+same season,2024-25,Last season's points repeated,11.9577,0.0,3.0,2.0,
+same season,2025-26,Model,5.1223,1.0,3.0,3.0,0.8
+same season,2025-26,Model without shots on target,5.4619,1.0,3.0,3.0,0.75
+same season,2025-26,Points per game carried on,7.1625,1.0,3.0,3.0,
+same season,2025-26,Last season's points repeated,11.125,0.0,2.0,1.0,
+next season,2020-21,Model,8.3935,1.0,3.0,2.0,0.85
+next season,2020-21,Points per game carried on,14.4979,0.0,3.0,0.0,
+next season,2020-21,Last season's points repeated,10.2729,1.0,3.0,1.2,
+next season,2020-21,Every team gets the same,14.105,0.05,0.8,0.45,
+next season,2021-22,Model,10.0688,1.0,3.0,2.0,0.8
+next season,2021-22,Points per game carried on,13.2782,0.0,2.3333,1.3333,
+next season,2021-22,Last season's points repeated,10.2759,0.0,3.0,1.0,
+next season,2021-22,Every team gets the same,14.42,0.05,0.8,0.45,
+next season,2022-23,Model,13.1699,1.0,2.0,0.0,0.6
+next season,2022-23,Points per game carried on,14.0488,1.0,1.0,2.0,
+next season,2022-23,Last season's points repeated,13.68,1.0,2.0,0.0,
+next season,2022-23,Every team gets the same,15.435,0.05,0.8,0.45,
+next season,2023-24,Model,7.9304,1.0,3.0,1.0,0.85
+next season,2023-24,Points per game carried on,12.3583,0.0,2.0,0.0,
+next season,2023-24,Last season's points repeated,9.0485,1.0,2.0,1.5,
+next season,2023-24,Every team gets the same,15.52,0.05,0.8,0.45,
+next season,2024-25,Model,10.2001,0.0,3.0,3.0,0.8
+next season,2024-25,Points per game carried on,13.7667,1.0,3.0,2.0,
+next season,2024-25,Last season's points repeated,13.1917,0.0,2.0,2.0,
+next season,2024-25,Every team gets the same,14.62,0.05,0.8,0.45,
+next season,2025-26,Model,9.5532,0.0,2.0,1.0,0.85
+next season,2025-26,Points per game carried on,11.752,0.0,1.0,1.6667,
+next season,2025-26,Last season's points repeated,11.3641,0.0,3.0,0.6667,
+next season,2025-26,Every team gets the same,11.09,0.05,0.8,0.45,

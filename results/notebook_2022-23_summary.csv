@@ -1,0 +1,6 @@
+method,average_miss,title_right,top4_right,relegated_right,champion,city_title_chance,arsenal_title_chance
+XGBoost,8.35,0.0,3.0,1.0,Arsenal,,
+AdaBoost,8.0,0.0,3.0,1.0,Arsenal,,
+Random Forest,7.4,0.0,3.0,1.0,Arsenal,,
+Current model,7.952942499999999,1.0,2.0,0.0,Man City,0.6952,0.2569
+Points per game carried on,7.748571428571429,0.0,3.0,1.0,Arsenal,,
