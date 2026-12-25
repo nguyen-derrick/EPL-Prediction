@@ -1,0 +1,602 @@
+[
+ {
+  "kick": "2026-12-26T12:30:00Z",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "win": [
+   44,
+   25,
+   31
+  ],
+  "goals": [
+   1.5,
+   1.2
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.12
+   },
+   {
+    "s": "1-0",
+    "chance": 0.103
+   },
+   {
+    "s": "2-1",
+    "chance": 0.088
+   }
+  ],
+  "both": 0.53,
+  "over": 0.5,
+  "scorers": [
+   {
+    "name": "Calvert-Lewin",
+    "team": "Leeds",
+    "chance": 0.345,
+    "goals": 9,
+    "doubt": false
+   },
+   {
+    "name": "N.Jackson",
+    "team": "Aston Villa",
+    "chance": 0.3,
+    "goals": 9,
+    "doubt": false
+   },
+   {
+    "name": "McGinn",
+    "team": "Aston Villa",
+    "chance": 0.182,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "Manzambi",
+    "team": "Aston Villa",
+    "chance": 0.159,
+    "goals": 3,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-26T15:00:00Z",
+  "home": "Everton",
+  "away": "Sunderland",
+  "win": [
+   46,
+   28,
+   26
+  ],
+  "goals": [
+   1.4,
+   0.9
+  ],
+  "scores": [
+   {
+    "s": "1-0",
+    "chance": 0.136
+   },
+   {
+    "s": "1-1",
+    "chance": 0.126
+   },
+   {
+    "s": "0-0",
+    "chance": 0.103
+   }
+  ],
+  "both": 0.45,
+  "over": 0.4,
+  "scorers": [
+   {
+    "name": "Barry",
+    "team": "Everton",
+    "chance": 0.414,
+    "goals": 7,
+    "doubt": false
+   },
+   {
+    "name": "Dewsbury-Hall",
+    "team": "Everton",
+    "chance": 0.174,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Isidor",
+    "team": "Sunderland",
+    "chance": 0.171,
+    "goals": 3,
+    "doubt": true
+   },
+   {
+    "name": "Dibling",
+    "team": "Everton",
+    "chance": 0.079,
+    "goals": 1,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-26T15:00:00Z",
+  "home": "Fulham",
+  "away": "Brighton",
+  "win": [
+   29,
+   26,
+   45
+  ],
+  "goals": [
+   1.1,
+   1.4
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.123
+   },
+   {
+    "s": "0-1",
+    "chance": 0.115
+   },
+   {
+    "s": "1-0",
+    "chance": 0.089
+   }
+  ],
+  "both": 0.5,
+  "over": 0.46,
+  "scorers": [
+   {
+    "name": "Muniz",
+    "team": "Fulham",
+    "chance": 0.223,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Hinshelwood",
+    "team": "Brighton",
+    "chance": 0.206,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Groß",
+    "team": "Brighton",
+    "chance": 0.169,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "De Cuyper",
+    "team": "Brighton",
+    "chance": 0.149,
+    "goals": 2,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-26T15:00:00Z",
+  "home": "Ipswich",
+  "away": "Brentford",
+  "win": [
+   24,
+   22,
+   54
+  ],
+  "goals": [
+   1.2,
+   1.9
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.099
+   },
+   {
+    "s": "1-2",
+    "chance": 0.095
+   },
+   {
+    "s": "0-1",
+    "chance": 0.084
+   }
+  ],
+  "both": 0.59,
+  "over": 0.61,
+  "scorers": [
+   {
+    "name": "Thiago",
+    "team": "Brentford",
+    "chance": 0.262,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Anthony",
+    "team": "Brentford",
+    "chance": 0.248,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "O.Dango",
+    "team": "Brentford",
+    "chance": 0.201,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Emersonn",
+    "team": "Ipswich",
+    "chance": 0.16,
+    "goals": 3,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-26T15:00:00Z",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "win": [
+   39,
+   25,
+   36
+  ],
+  "goals": [
+   1.4,
+   1.3
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.119
+   },
+   {
+    "s": "1-0",
+    "chance": 0.092
+   },
+   {
+    "s": "0-1",
+    "chance": 0.088
+   }
+  ],
+  "both": 0.55,
+  "over": 0.51,
+  "scorers": [
+   {
+    "name": "Solanke",
+    "team": "Tottenham",
+    "chance": 0.263,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "Evanilson",
+    "team": "Bournemouth",
+    "chance": 0.21,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Maddison",
+    "team": "Tottenham",
+    "chance": 0.161,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Tavernier",
+    "team": "Bournemouth",
+    "chance": 0.16,
+    "goals": 6,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-26T17:30:00Z",
+  "home": "Hull",
+  "away": "Liverpool",
+  "win": [
+   32,
+   25,
+   43
+  ],
+  "goals": [
+   1.3,
+   1.5
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.117
+   },
+   {
+    "s": "0-1",
+    "chance": 0.093
+   },
+   {
+    "s": "1-2",
+    "chance": 0.087
+   }
+  ],
+  "both": 0.56,
+  "over": 0.53,
+  "scorers": [
+   {
+    "name": "Isak",
+    "team": "Liverpool",
+    "chance": 0.32,
+    "goals": 7,
+    "doubt": false
+   },
+   {
+    "name": "Belloumi",
+    "team": "Hull",
+    "chance": 0.174,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Wirtz",
+    "team": "Liverpool",
+    "chance": 0.161,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Szoboszlai",
+    "team": "Liverpool",
+    "chance": 0.16,
+    "goals": 3,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-26T20:00:00Z",
+  "home": "Newcastle",
+  "away": "Man City",
+  "win": [
+   30,
+   23,
+   47
+  ],
+  "goals": [
+   1.3,
+   1.7
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.107
+   },
+   {
+    "s": "1-2",
+    "chance": 0.091
+   },
+   {
+    "s": "0-1",
+    "chance": 0.083
+   }
+  ],
+  "both": 0.6,
+  "over": 0.58,
+  "scorers": [
+   {
+    "name": "Haaland",
+    "team": "Man City",
+    "chance": 0.452,
+    "goals": 15,
+    "doubt": false
+   },
+   {
+    "name": "Barnes",
+    "team": "Newcastle",
+    "chance": 0.261,
+    "goals": 8,
+    "doubt": false
+   },
+   {
+    "name": "Enzo",
+    "team": "Man City",
+    "chance": 0.139,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Ndiaye",
+    "team": "Man City",
+    "chance": 0.133,
+    "goals": 1,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-27T14:00:00Z",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "win": [
+   25,
+   21,
+   54
+  ],
+  "goals": [
+   1.4,
+   2.1
+  ],
+  "scores": [
+   {
+    "s": "1-2",
+    "chance": 0.091
+   },
+   {
+    "s": "1-1",
+    "chance": 0.089
+   },
+   {
+    "s": "0-2",
+    "chance": 0.068
+   }
+  ],
+  "both": 0.65,
+  "over": 0.67,
+  "scorers": [
+   {
+    "name": "Thomas-Asante",
+    "team": "Coventry",
+    "chance": 0.289,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "Rogers",
+    "team": "Chelsea",
+    "chance": 0.275,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Palmer",
+    "team": "Chelsea",
+    "chance": 0.233,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Rudoni",
+    "team": "Coventry",
+    "chance": 0.223,
+    "goals": 4,
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-27T16:30:00Z",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "win": [
+   46,
+   24,
+   30
+  ],
+  "goals": [
+   1.7,
+   1.3
+  ],
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.109
+   },
+   {
+    "s": "2-1",
+    "chance": 0.091
+   },
+   {
+    "s": "1-0",
+    "chance": 0.085
+   }
+  ],
+  "both": 0.59,
+  "over": 0.57,
+  "scorers": [
+   {
+    "name": "B.Fernandes",
+    "team": "Man United",
+    "chance": 0.284,
+    "goals": 7,
+    "doubt": false
+   },
+   {
+    "name": "Mbeumo",
+    "team": "Man United",
+    "chance": 0.251,
+    "goals": 5,
+    "doubt": false
+   },
+   {
+    "name": "Gibbs-White",
+    "team": "Nott'm Forest",
+    "chance": 0.208,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Delap",
+    "team": "Nott'm Forest",
+    "chance": 0.167,
+    "goals": 5,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2026-12-27T19:00:00Z",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "win": [
+   17,
+   22,
+   61
+  ],
+  "goals": [
+   0.9,
+   1.9
+  ],
+  "scores": [
+   {
+    "s": "0-1",
+    "chance": 0.117
+   },
+   {
+    "s": "0-2",
+    "chance": 0.11
+   },
+   {
+    "s": "1-1",
+    "chance": 0.102
+   }
+  ],
+  "both": 0.5,
+  "over": 0.53,
+  "scorers": [
+   {
+    "name": "Havertz",
+    "team": "Arsenal",
+    "chance": 0.229,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Ødegaard",
+    "team": "Arsenal",
+    "chance": 0.191,
+    "goals": 5,
+    "doubt": false
+   },
+   {
+    "name": "Madueke",
+    "team": "Arsenal",
+    "chance": 0.149,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "Yeremy",
+    "team": "Crystal Palace",
+    "chance": 0.078,
+    "goals": 3,
+    "doubt": false
+   }
+  ]
+ }
+]
