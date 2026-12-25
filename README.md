@@ -93,6 +93,21 @@ What this says:
 
 Season by season results are in [test_by_season.csv](results/test_by_season.csv).
 
+## One round at a time
+
+`matchday.py` predicts single matches: who wins, the likeliest scores and who scores. The Boxing Day picks, with reasons, are at [Beat My Model](https://derricknguyen.vercel.app/demos/boxing-day).
+
+```bash
+python matchday.py 17 --as-of 2026-12-21   # one round, saved to results/round-17.json
+python matchday.py --test                  # single matches and scorers on past seasons
+```
+
+- **Single matches are hard.** Over 1,540 past matches it picked 51% right. Always picking the home team gets 43%.
+- **The chances hold up.** When it gave a result about 50%, that result happened 49% of the time.
+- **So do most scorer chances.** Over 4,392 player matches in 2025-26, players given about 24% scored 24% of the time. Above 40% it said 47% and 42% scored, from only 31 cases.
+
+Injured and suspended players are left out of the scorers, but their team is not marked down for missing them. Player stats come from [Fantasy Premier League](https://fantasy.premierleague.com/), and past ones from [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League). Player numbers change every day, so a later run will not match the saved file exactly.
+
 ## The original 2022-23 project
 
 This started as a [notebook](premier-league-prediction-2022-2023-season.ipynb) that predicted the 2022-23 table from team stats such as expected goals and passing. It used results up to November 13, 2022.
