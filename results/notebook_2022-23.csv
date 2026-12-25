@@ -1,0 +1,21 @@
+team,real_points,XGBoost,AdaBoost,Random Forest,Current model,Points per game carried on
+Man City,89,87,84,86,84.7,86.9
+Arsenal,84,98,97,90,79.3,100.4
+Man United,75,55,58,60,65.2,70.6
+Newcastle,71,77,75,74,63.2,76.0
+Liverpool,67,66,67,72,69.7,59.7
+Brighton,62,61,63,62,56.7,57.0
+Aston Villa,61,43,44,45,47.7,45.6
+Tottenham,60,67,68,68,67.6,73.5
+Brentford,59,46,47,48,46.3,48.1
+Fulham,52,45,47,46,45.1,48.1
+Crystal Palace,45,51,49,49,49.8,51.6
+Chelsea,44,56,54,56,61.7,57.0
+Wolves,41,30,31,32,34.8,25.3
+West Ham,40,37,37,39,44.6,35.5
+Bournemouth,39,38,39,39,37.7,40.5
+Nott'm Forest,38,30,29,30,30.4,32.9
+Everton,36,40,36,38,37.9,35.5
+Leicester,34,46,48,46,49.7,43.1
+Leeds,31,47,52,50,41.3,40.7
+Southampton,25,30,32,33,38.9,30.4
