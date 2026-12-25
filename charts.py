@@ -199,6 +199,84 @@ def draw_notebook():
     save(fig, "notebook-2022-23.png")
 
 
+def draw_race(race, subtitle):
+    """Points after each match. `race` has one row per match and one column per team."""
+    colours = [BLUE, ORANGE, AQUA, "#8e44ad"]
+    fig, ax = plt.subplots(figsize=(8.3, 5.2))
+    fig.subplots_adjust(left=0.085, right=0.755, top=0.84, bottom=0.11)
+    last = race.iloc[-1].sort_values()
+    heights = last.to_numpy(dtype=float)
+    for i in range(1, len(heights)):  # keep the names from touching
+        heights[i] = max(heights[i], heights[i - 1] + 1.9)
+    for team, height in zip(last.index, heights):
+        colour = colours[list(race.columns).index(team)] if team in race.columns[:4] else GREY
+        ax.plot(race.index, race[team], color=colour, linewidth=2.6 if colour != GREY else 1.8)
+        ax.text(race.index[-1] + 0.35, height, f"{full(team)}  {last[team]:.0f}", va="center",
+                color=colour if colour != GREY else SOFT_INK, fontweight="bold")
+    ax.set_xlim(1, race.index[-1])
+    ax.set_ylim(0, None)
+    ax.set_xticks(range(2, race.index[-1] + 1, 2))
+    ax.set_xlabel("Matches played")
+    ax.set_ylabel("Points", color=SOFT_INK)
+    ax.grid(axis="y")
+    heading(fig, "The race so far, 2026-27", subtitle)
+    save(fig, "race-2026-27.png")
+
+
+def draw_strengths(strengths):
+    """Attack against defence. The best teams are at the top right."""
+    fig, ax = plt.subplots(figsize=(8.3, 6.6))
+    fig.subplots_adjust(left=0.09, right=0.97, top=0.87, bottom=0.09)
+    ax.axhline(0, color=GRID, linewidth=1.4)
+    ax.axvline(0, color=GRID, linewidth=1.4)
+    ax.plot(strengths.attack, strengths.defence, "o", color=BLUE, markersize=9, markeredgecolor="white", markeredgewidth=1.4)
+    fig.canvas.draw()
+    taken = []
+    for team, row in strengths.sort_values("attack", ascending=False).iterrows():
+        # Try each side of the dot, and keep the first spot that covers nothing.
+        for x, y, ha, va in [(8, 0, "left", "center"), (-8, 0, "right", "center"), (0, 9, "center", "bottom"),
+                             (0, -9, "center", "top"), (8, 9, "left", "bottom"), (8, -9, "left", "top"),
+                             (-8, 9, "right", "bottom"), (-8, -9, "right", "top")]:
+            label = ax.annotate(full(team), (row.attack, row.defence), (x, y), textcoords="offset points",
+                                ha=ha, va=va, fontsize=9.8)
+            box = label.get_window_extent()
+            dots = ax.transData.transform(strengths[["attack", "defence"]])
+            clear = not any(box.overlaps(t) for t in taken) and not any(
+                box.x0 - 6 < dx < box.x1 + 6 and box.y0 - 6 < dy < box.y1 + 6 for dx, dy in dots)
+            inside = ax.get_window_extent().x0 < box.x0 and box.x1 < ax.get_window_extent().x1
+            if clear and inside:
+                break
+            label.remove()
+        else:
+            label = ax.annotate(full(team), (row.attack, row.defence), (8, 0), textcoords="offset points", va="center", fontsize=9.8)
+            box = label.get_window_extent()
+        taken.append(box)
+    ax.set_xlabel("Attack: further right scores more")
+    ax.set_ylabel("Defence: higher up concedes less", color=SOFT_INK)
+    ax.set_xticks([])
+    ax.set_yticks([])
+    ax.spines["bottom"].set_visible(False)
+    heading(fig, "How strong the model thinks each team is", "The lines cross at the league average")
+    save(fig, "strengths-2026-27.png")
+
+
+def draw_scores(scores):
+    """The 2022-23 notebook's own score for each of its seven models."""
+    scores = scores.sort_values()
+    best = scores.index[-3:]
+    fig, ax = plt.subplots(figsize=(8.3, 3.9))
+    fig.subplots_adjust(left=0.235, right=0.95, top=0.79, bottom=0.04)
+    ax.barh(range(len(scores)), scores, height=0.58, color=[BLUE if m in best else PALE_BLUE for m in scores.index])
+    for row, score in enumerate(scores):
+        ax.text(score + 1, row, f"{score:.0f}%", va="center")
+    ax.set_yticks(range(len(scores)), scores.index)
+    ax.set_xlim(0, 105)
+    ax.set_xticks([])
+    ax.spines["bottom"].set_visible(False)
+    heading(fig, "How well seven models fit past seasons", "R-squared from the 2022-23 notebook. The three in dark blue made the forecast")
+    save(fig, "scores-2022-23.png")
+
+
 def draw_all():
     draw_this_season()
     draw_chances()
