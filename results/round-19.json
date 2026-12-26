@@ -1,0 +1,682 @@
+[
+ {
+  "kick": "2027-01-01T20:00:00Z",
+  "home": "Leeds",
+  "away": "Everton",
+  "win": [
+   48,
+   26,
+   26
+  ],
+  "goals": [
+   1.5,
+   1.0
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-0",
+    "chance": 0.122
+   },
+   {
+    "s": "1-1",
+    "chance": 0.122
+   },
+   {
+    "s": "2-0",
+    "chance": 0.091
+   },
+   {
+    "s": "2-1",
+    "chance": 0.09
+   },
+   {
+    "s": "0-0",
+    "chance": 0.084
+   }
+  ],
+  "both": 0.49,
+  "scorers": [
+   {
+    "name": "Calvert-Lewin",
+    "team": "Leeds",
+    "chance": 0.387,
+    "goals": 9,
+    "doubt": false
+   },
+   {
+    "name": "Barry",
+    "team": "Everton",
+    "chance": 0.313,
+    "goals": 7,
+    "doubt": false
+   },
+   {
+    "name": "Dewsbury-Hall",
+    "team": "Everton",
+    "chance": 0.12,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Bogle",
+    "team": "Leeds",
+    "chance": 0.119,
+    "goals": 2,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T12:30:00Z",
+  "home": "Brighton",
+  "away": "Man United",
+  "win": [
+   53,
+   22,
+   25
+  ],
+  "goals": [
+   2.0,
+   1.3
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.098
+   },
+   {
+    "s": "2-1",
+    "chance": 0.095
+   },
+   {
+    "s": "1-0",
+    "chance": 0.079
+   },
+   {
+    "s": "2-0",
+    "chance": 0.076
+   },
+   {
+    "s": "3-1",
+    "chance": 0.062
+   }
+  ],
+  "both": 0.61,
+  "scorers": [
+   {
+    "name": "Hinshelwood",
+    "team": "Brighton",
+    "chance": 0.25,
+    "goals": 5,
+    "doubt": false
+   },
+   {
+    "name": "B.Fernandes",
+    "team": "Man United",
+    "chance": 0.22,
+    "goals": 7,
+    "doubt": false
+   },
+   {
+    "name": "Groß",
+    "team": "Brighton",
+    "chance": 0.218,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Mbeumo",
+    "team": "Man United",
+    "chance": 0.194,
+    "goals": 5,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T15:00:00Z",
+  "home": "Arsenal",
+  "away": "Ipswich",
+  "win": [
+   80,
+   13,
+   7
+  ],
+  "goals": [
+   2.7,
+   0.7
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "2-0",
+    "chance": 0.127
+   },
+   {
+    "s": "3-0",
+    "chance": 0.113
+   },
+   {
+    "s": "1-0",
+    "chance": 0.097
+   },
+   {
+    "s": "2-1",
+    "chance": 0.082
+   },
+   {
+    "s": "4-0",
+    "chance": 0.076
+   }
+  ],
+  "both": 0.44,
+  "scorers": [
+   {
+    "name": "Havertz",
+    "team": "Arsenal",
+    "chance": 0.305,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Ødegaard",
+    "team": "Arsenal",
+    "chance": 0.257,
+    "goals": 5,
+    "doubt": false
+   },
+   {
+    "name": "Madueke",
+    "team": "Arsenal",
+    "chance": 0.202,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "Bruno G.",
+    "team": "Arsenal",
+    "chance": 0.181,
+    "goals": 3,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T15:00:00Z",
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "win": [
+   59,
+   21,
+   20
+  ],
+  "goals": [
+   2.0,
+   1.1
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.098
+   },
+   {
+    "s": "2-1",
+    "chance": 0.097
+   },
+   {
+    "s": "1-0",
+    "chance": 0.09
+   },
+   {
+    "s": "2-0",
+    "chance": 0.09
+   },
+   {
+    "s": "3-1",
+    "chance": 0.065
+   }
+  ],
+  "both": 0.57,
+  "scorers": [
+   {
+    "name": "Thiago",
+    "team": "Brentford",
+    "chance": 0.258,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Anthony",
+    "team": "Brentford",
+    "chance": 0.236,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "O.Dango",
+    "team": "Brentford",
+    "chance": 0.2,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Lewis-Potter",
+    "team": "Brentford",
+    "chance": 0.163,
+    "goals": 5,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T15:00:00Z",
+  "home": "Liverpool",
+  "away": "Coventry",
+  "win": [
+   75,
+   15,
+   10
+  ],
+  "goals": [
+   2.6,
+   0.9
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "2-0",
+    "chance": 0.105
+   },
+   {
+    "s": "3-0",
+    "chance": 0.091
+   },
+   {
+    "s": "2-1",
+    "chance": 0.089
+   },
+   {
+    "s": "1-0",
+    "chance": 0.081
+   },
+   {
+    "s": "3-1",
+    "chance": 0.077
+   }
+  ],
+  "both": 0.53,
+  "scorers": [
+   {
+    "name": "Isak",
+    "team": "Liverpool",
+    "chance": 0.488,
+    "goals": 7,
+    "doubt": false
+   },
+   {
+    "name": "Wirtz",
+    "team": "Liverpool",
+    "chance": 0.263,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Szoboszlai",
+    "team": "Liverpool",
+    "chance": 0.261,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Thomas-Asante",
+    "team": "Coventry",
+    "chance": 0.193,
+    "goals": 2,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T15:00:00Z",
+  "home": "Nott'm Forest",
+  "away": "Fulham",
+  "win": [
+   48,
+   26,
+   26
+  ],
+  "goals": [
+   1.5,
+   1.0
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.121
+   },
+   {
+    "s": "1-0",
+    "chance": 0.117
+   },
+   {
+    "s": "2-1",
+    "chance": 0.091
+   },
+   {
+    "s": "2-0",
+    "chance": 0.089
+   },
+   {
+    "s": "0-1",
+    "chance": 0.081
+   }
+  ],
+  "both": 0.5,
+  "scorers": [
+   {
+    "name": "Gibbs-White",
+    "team": "Nott'm Forest",
+    "chance": 0.238,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Muniz",
+    "team": "Fulham",
+    "chance": 0.193,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Delap",
+    "team": "Nott'm Forest",
+    "chance": 0.192,
+    "goals": 5,
+    "doubt": false
+   },
+   {
+    "name": "Ndoye",
+    "team": "Nott'm Forest",
+    "chance": 0.149,
+    "goals": 4,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T15:00:00Z",
+  "home": "Sunderland",
+  "away": "Hull",
+  "win": [
+   47,
+   26,
+   27
+  ],
+  "goals": [
+   1.5,
+   1.0
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.123
+   },
+   {
+    "s": "1-0",
+    "chance": 0.123
+   },
+   {
+    "s": "2-1",
+    "chance": 0.089
+   },
+   {
+    "s": "2-0",
+    "chance": 0.089
+   },
+   {
+    "s": "0-1",
+    "chance": 0.086
+   }
+  ],
+  "both": 0.49,
+  "scorers": [
+   {
+    "name": "Isidor",
+    "team": "Sunderland",
+    "chance": 0.239,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Belloumi",
+    "team": "Hull",
+    "chance": 0.14,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Hume",
+    "team": "Sunderland",
+    "chance": 0.111,
+    "goals": 1,
+    "doubt": false
+   },
+   {
+    "name": "O'Nien",
+    "team": "Sunderland",
+    "chance": 0.104,
+    "goals": 1,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-02T17:30:00Z",
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "win": [
+   44,
+   24,
+   32
+  ],
+  "goals": [
+   1.6,
+   1.3
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.112
+   },
+   {
+    "s": "2-1",
+    "chance": 0.09
+   },
+   {
+    "s": "1-0",
+    "chance": 0.086
+   },
+   {
+    "s": "1-2",
+    "chance": 0.074
+   },
+   {
+    "s": "0-1",
+    "chance": 0.071
+   }
+  ],
+  "both": 0.58,
+  "scorers": [
+   {
+    "name": "N.Jackson",
+    "team": "Aston Villa",
+    "chance": 0.267,
+    "goals": 10,
+    "doubt": false
+   },
+   {
+    "name": "Evanilson",
+    "team": "Bournemouth",
+    "chance": 0.242,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Tavernier",
+    "team": "Bournemouth",
+    "chance": 0.173,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "McGinn",
+    "team": "Aston Villa",
+    "chance": 0.153,
+    "goals": 2,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-03T14:00:00Z",
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "win": [
+   52,
+   22,
+   26
+  ],
+  "goals": [
+   1.9,
+   1.3
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.099
+   },
+   {
+    "s": "2-1",
+    "chance": 0.094
+   },
+   {
+    "s": "1-0",
+    "chance": 0.077
+   },
+   {
+    "s": "2-0",
+    "chance": 0.074
+   },
+   {
+    "s": "1-2",
+    "chance": 0.064
+   }
+  ],
+  "both": 0.62,
+  "scorers": [
+   {
+    "name": "Barnes",
+    "team": "Newcastle",
+    "chance": 0.256,
+    "goals": 8,
+    "doubt": false
+   },
+   {
+    "name": "Rogers",
+    "team": "Chelsea",
+    "chance": 0.255,
+    "goals": 6,
+    "doubt": false
+   },
+   {
+    "name": "Palmer",
+    "team": "Chelsea",
+    "chance": 0.215,
+    "goals": 4,
+    "doubt": false
+   },
+   {
+    "name": "Neto",
+    "team": "Chelsea",
+    "chance": 0.178,
+    "goals": 3,
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "kick": "2027-01-03T16:30:00Z",
+  "home": "Man City",
+  "away": "Tottenham",
+  "win": [
+   58,
+   22,
+   20
+  ],
+  "goals": [
+   2.0,
+   1.1
+  ],
+  "price": false,
+  "scores": [
+   {
+    "s": "1-1",
+    "chance": 0.101
+   },
+   {
+    "s": "2-1",
+    "chance": 0.097
+   },
+   {
+    "s": "1-0",
+    "chance": 0.095
+   },
+   {
+    "s": "2-0",
+    "chance": 0.092
+   },
+   {
+    "s": "3-1",
+    "chance": 0.064
+   }
+  ],
+  "both": 0.56,
+  "scorers": [
+   {
+    "name": "Haaland",
+    "team": "Man City",
+    "chance": 0.495,
+    "goals": 15,
+    "doubt": false
+   },
+   {
+    "name": "Solanke",
+    "team": "Tottenham",
+    "chance": 0.194,
+    "goals": 2,
+    "doubt": false
+   },
+   {
+    "name": "Enzo",
+    "team": "Man City",
+    "chance": 0.157,
+    "goals": 3,
+    "doubt": false
+   },
+   {
+    "name": "Ndiaye",
+    "team": "Man City",
+    "chance": 0.15,
+    "goals": 1,
+    "doubt": false
+   }
+  ]
+ }
+]

@@ -124,21 +124,27 @@ def promoted_teams(seasons, code):
 # --------------------------------------------------------------- the model
 
 
-def fit_strengths(games, half_life=None, shot_weight=0.0, penalty=PENALTY, start=None):
+def goals_and_shots(games, shot_weight):
+    """Blend goals with shots on target, turned into goals at the average rate."""
+    goals = np.r_[games.FTHG, games.FTAG].astype(float)
+    shots = np.r_[games.HST, games.AST].astype(float)
+    return (1 - shot_weight) * goals + shot_weight * shots * goals.sum() / shots.sum()
+
+
+def fit_strengths(games, half_life=None, shot_weight=0.0, penalty=PENALTY, start=None, scored=None):
     """Poisson model: log(goals) = base + home edge + own attack - other side's defence.
 
     `start` gives the strength a team is held near when we know little about it
-    (0 is an average team). Solved with Newton's method.
+    (0 is an average team). `scored` replaces the goals to learn from: all home sides, then all away sides.
+    Solved with Newton's method.
     """
     teams = teams_in(games)
     index = {team: i for i, team in enumerate(teams)}
     home, away = games.HomeTeam.map(index).to_numpy(), games.AwayTeam.map(index).to_numpy()
     n, m = len(teams), len(games)
 
-    # Blend goals with shots on target, turned into goals at the average rate.
-    goals = np.r_[games.FTHG, games.FTAG].astype(float)
-    shots = np.r_[games.HST, games.AST].astype(float)
-    scored = (1 - shot_weight) * goals + shot_weight * shots * goals.sum() / shots.sum()
+    if scored is None:
+        scored = goals_and_shots(games, shot_weight)
 
     # One row per team per match. Columns: base, home edge, attacks, defences.
     X = np.zeros((2 * m, 2 + 2 * n))

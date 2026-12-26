@@ -1,0 +1,6 @@
+method,matches,right,draws_picked,share,log_loss
+Results only (the old way),2303,1223,0,0.531046,0.9819
+Results and past prices,2303,1231,0,0.53452,0.9757
+"Half that, half today's price",2303,1243,0,0.539731,0.9723
+Betting market alone,2303,1254,0,0.544507,0.9707
+Always the home team,2303,1009,0,0.438124,
