@@ -58,7 +58,7 @@ Points are for seasons when the team is in the league. See [all teams](results/f
 
 For 2027-28, each run drops its own bottom three and keeps the other 17. Strengths move 7% closer to the average, which is what past seasons showed, and get extra random change. The three new teams copy the strength of promoted teams picked at random from the 45 since 2011-12.
 
-All the code is in [predict.py](predict.py). The charts are in [charts.py](charts.py).
+The season forecast is in [predict.py](predict.py) and the charts are in [charts.py](charts.py). Single matches are in [matchday.py](matchday.py) and [market.py](market.py).
 
 ## How well it does
 
@@ -98,15 +98,35 @@ Season by season results are in [test_by_season.csv](results/test_by_season.csv)
 `matchday.py` predicts single matches: who wins, the likeliest scores and who scores. The Boxing Day picks, with reasons, are at [Beat My Model](https://derricknguyen.vercel.app/demos/boxing-day).
 
 ```bash
-python matchday.py 17 --as-of 2026-12-21   # one round, saved to results/round-17.json
-python matchday.py --test                  # single matches and scorers on past seasons
+python matchday.py 21       # one round, saved to results/round-21.json
+python market.py --test     # every match since 2019-20, one by one
+python market.py --tune     # how the settings were chosen, on 2012-13 to 2018-19
+python matchday.py --test   # scorers in 2025-26
 ```
 
-- **Single matches are hard.** Over 1,540 past matches it picked 51% right. Always picking the home team gets 43%.
-- **The chances hold up.** When it gave a result about 50%, that result happened 49% of the time.
-- **So do most scorer chances.** Over 4,392 player matches in 2025-26, players given about 24% scored 24% of the time. Above 40% it said 47% and 42% scored, from only 31 cases.
+**What changed on December 26, 2026.** The first version learned from goals and shots only. Now it also learns from betting prices, because a price says how good the market thought each side was, whatever the score turned out to be. If a match has a price today, that counts for half of the prediction.
 
-Injured and suspended players are left out of the scorers, but their team is not marked down for missing them. Player stats come from [Fantasy Premier League](https://fantasy.premierleague.com/), and past ones from [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League). Player numbers change every day, so a later run will not match the saved file exactly.
+I went back through 2,303 matches from 2019-20 to 2025-26. Each was predicted using only what was known before it.
+
+| Method | Right | Share | Log loss |
+| --- | --- | --- | --- |
+| Results only (the old way) | 1,223 | 53.1% | 0.982 |
+| Results and past prices | 1,231 | 53.5% | 0.976 |
+| Half that, half today's price | 1,243 | 54.0% | 0.972 |
+| Betting market alone | 1,254 | 54.5% | 0.971 |
+| Always the home team | 1,009 | 43.8% | |
+
+Log loss marks the percentages, not just the pick. Lower is better.
+
+- **It is better, but not by much.** That is 20 more right in 2,303.
+- **It still does not beat the market.** Nothing here should be used to bet.
+- **About 54% may be close to the limit.** Football has few goals and many draws, and even the market gets no further.
+- **It never picked a draw,** although 23% of these matches were drawn. A draw is rarely the likeliest of the three results.
+- **The scorer chances hold up.** Over 4,392 player matches in 2025-26, players given about 24% scored 24% of the time. Above 40% it said 48% and 50% scored, from only 30 cases.
+
+[Round 17](results/round-17.json) was predicted by the first version. Rounds [18](results/round-18.json), [19](results/round-19.json) and [20](results/round-20.json) are the picks as posted on December 26, after that day's first five matches. They learned from past prices, but did not use the prices on the day. The season forecast above still uses results only.
+
+Injured and suspended players are left out of the scorers, but their team is not marked down for missing them. Prices come from [football-data.co.uk](https://www.football-data.co.uk/) and, on the day, ESPN. Player stats come from [Fantasy Premier League](https://fantasy.premierleague.com/), and past ones from [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League). Player numbers change every day, so a later run will not match the saved file exactly.
 
 ## The original 2022-23 project
 
